@@ -1,5 +1,4 @@
 #Checked balance parameters 
-
 s = "({[]})"
 stack = []
 
@@ -14,5 +13,4 @@ for char in s:
         if not stack or stack.pop() != pairs[char]:
             valid = False
             break
-
 print(valid)
