@@ -1,9 +1,9 @@
 #Checked balance parameters 
+
 s = "({[]})"
 stack = []
 
 pairs = {')': '(', '}': '{', ']': '['}
-
 valid = True
 
 for char in s:
